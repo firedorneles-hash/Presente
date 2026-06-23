@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa História ❤️</title>
+    <!-- Google Fonts for typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <section class="history-section">
+        <header class="main-header">
+            <h1>Nossa História ❤️</h1>
+        </header>
+
+        <main class="timeline-container">
+            <!-- Cartão 1: Nos conhecemos -->
+            <div class="card fade-in">
+                <h2 class="card-title">Nos conhecemos ❤️</h2>
+                <div class="fixed-date">18/08/2025</div>
+                <div class="counter" id="counter-meet">
+                    <div class="time-line"><span class="val years">0</span> <span class="years-label">anos</span></div>
+                    <div class="time-line"><span class="val months">0</span> <span class="months-label">meses</span></div>
+                    <div class="time-line"><span class="val days">0</span> <span class="days-label">dias</span></div>
+                </div>
+            </div>
+
+            <!-- Cartão 2: Começamos a namorar -->
+            <div class="card fade-in" style="animation-delay: 0.3s">
+                <h2 class="card-title">Começamos a namorar ❤️</h2>
+                <div class="fixed-date">28/10/2025</div>
+                <div class="counter" id="counter-dating">
+                    <div class="time-line"><span class="val years">0</span> <span class="years-label">anos</span></div>
+                    <div class="time-line"><span class="val months">0</span> <span class="months-label">meses</span></div>
+                    <div class="time-line"><span class="val days">0</span> <span class="days-label">dias</span></div>
+                </div>
+            </div>
+        </main>
+
+        <div class="history-music-area fade-in" id="history-music-area" style="animation-delay: 0.5s">
+            <div id="history-emoji-container"></div>
+            <h3 class="history-music-title">🎶 APERTE O PLAY PARA CONTINUAR 🎶</h3>
+            <p class="history-music-desc">"Uma música especial que faz parte desta surpresa preparada com muito carinho para você. ❤️"</p>
+            <div class="history-music-player">
+                <audio id="history-audio" src="musica.mp3" preload="metadata" loop></audio>
+                <button class="heart-play-btn" id="history-play-btn">
+                    <svg class="heart-shape" viewBox="0 0 32 29.6">
+                        <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                        c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+                    </svg>
+                    <span class="play-icon" id="history-play-icon">▶️</span>
+                </button>
+                <div class="history-progress-container" id="history-progress-container">
+                    <div class="history-progress-bar" id="history-progress-bar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nova seção de distância -->
+    <section class="distance-section">
+        <h2 class="story-title fade-in">Mesmo longe, sempre juntos ❤️</h2>
+        
+        <div class="distance-box fade-in" style="animation-delay: 0.2s">
+            <div class="distance-highlight">
+                <span class="distance-value">1.350</span>
+                <span class="distance-unit">km</span>
+            </div>
+            <p class="distance-text">Hoje existe uma distância de 1.350 km entre nós, mas nenhuma estrada, nenhum quilômetro e nenhum lugar consegue diminuir o amor que sinto por você. Porque mesmo estando longe dos seus braços, meu coração está sempre perto do seu... a distância entre nossos corações é de apenas 0 cm. ❤️</p>
+        </div>
+    </section>
+
+    <section class="story-text-section">
+        <h2 class="story-title fade-in">Criados para se Encontrar ❤️</h2>
+        
+        <div class="story-box fade-in" style="animation-delay: 0.3s">
+            <p class="story-date">18 de Agosto de 2025</p>
+            <p>Existem encontros que parecem acontecer por acaso, mas eu acredito que Deus escreve histórias de formas que muitas vezes não conseguimos entender naquele momento.</p>
+            <p>Naquele dia, eu não imaginava que uma simples conversa se transformaria em algo tão importante para mim. Com o passar do tempo, entre risadas, momentos compartilhados e tantas conversas, você se tornou uma parte especial dos meus dias.</p>
+            <p>Olhando para trás, vejo o cuidado de Deus em cada detalhe. Vejo como Ele cruzou os nossos caminhos no momento certo e permitiu que nossa história começasse a ser escrita.</p>
+            <p>Talvez naquele dia eu não entendesse o que estava acontecendo, mas hoje tenho certeza de que nada foi por acaso.</p>
+            <p>E foi assim que Deus deu início a uma das histórias mais especiais da minha vida: a nossa. ❤️</p>
+        </div>
+    </section>
+
+    <!-- Nova seção de qualidades -->
+    <section class="qualities-section">
+        <h2 class="story-title fade-in">O QUE MAIS GOSTO NELA ❤️</h2>
+        
+        <div class="qualities-grid">
+            <!-- Primeira linha -->
+            <div class="quality-card fade-in" style="animation-delay: 0.1s">
+                <div class="quality-img-placeholder" style="border: none;">
+                    <img src="sorriso.jpeg" alt="Sorriso" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="quality-title">Sorriso</h3>
+            </div>
+            <div class="quality-card fade-in" style="animation-delay: 0.2s">
+                <div class="quality-img-placeholder" style="border: none;">
+                    <img src="olhar.jpeg" alt="Olhar" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="quality-title">Olhar</h3>
+            </div>
+            <div class="quality-card fade-in" style="animation-delay: 0.3s">
+                <div class="quality-img-placeholder" style="border: none;">
+                    <img src="cabelo.jpeg" alt="Cabelo" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="quality-title">Cabelo</h3>
+            </div>
+            <!-- Segunda linha -->
+            <div class="quality-card fade-in" style="animation-delay: 0.4s">
+                <div class="quality-img-placeholder" style="border: none;">
+                    <img src="risada.jpeg" alt="Risada" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="quality-title">Risada </h3>
+            </div>
+            <div class="quality-card fade-in" style="animation-delay: 0.5s">
+                <div class="quality-img-placeholder" style="border: none;">
+                    <img src="voz.jpeg" alt="Voz" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="quality-title">Voz </h3>
+            </div>
+            <div class="quality-card fade-in" style="animation-delay: 0.6s">
+                <div class="quality-img-placeholder" style="border: none;">
+                    <img src="companheirismo.jpeg" alt="Companheirismo" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="quality-title">Companheirismo </h3>
+            </div>
+            <!-- Terceira linha -->
+            <div class="quality-card fade-in" style="animation-delay: 0.7s">
+                <div class="quality-img-placeholder" style="border: none;">
+                    <img src="coração.jpeg" alt="Coração" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="quality-title">Coração</h3>
+            </div>
+            <div class="quality-card fade-in" style="animation-delay: 0.8s">
+                <div class="quality-img-placeholder" style="border: none;">
+                    <img src="respeito.jpeg" alt="Respeito" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="quality-title">Respeito</h3>
+            </div>
+            <div class="quality-card fade-in" style="animation-delay: 0.9s">
+                <div class="quality-img-placeholder" style="border: none;">
+                    <img src="de.jpeg" alt="Ela é de Deus" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="quality-title">Ela é de Deus</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nova seção de filhos -->
+    <section class="children-section">
+        <h2 class="story-title fade-in children-title">COMO VÃO SER NOSSOS FILHOS DE ACORDO COM A IA ❤️</h2>
+        
+        <div class="children-grid">
+            <div class="child-card fade-in" id="card-james" style="animation-delay: 0.1s">
+                <div class="child-img-placeholder" style="border: none;">
+                    <img src="filho.jpeg" alt="James" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="child-name">James</h3>
+            </div>
+            <div class="child-card fade-in" id="card-chloe" style="animation-delay: 0.2s">
+                <div class="child-img-placeholder" style="border: none;">
+                    <img src="filha.jpeg" alt="Chloe" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3 class="child-name">Chloe</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nova seção de favoritos -->
+    <section class="favorites-section">
+        <h2 class="story-title fade-in favorites-title">❤️ FAVORITOS DA MINHA PRINCESA ❤️</h2>
+        
+        <div class="favorites-grid">
+            <div class="favorite-card fade-in color-card" style="animation-delay: 0.1s">
+                <div class="favorite-icon">🎨</div>
+                <h3 class="favorite-title">Cor Favorita</h3>
+                <p class="favorite-value">Preto 🖤 e Rosa 🌸</p>
+            </div>
+            <div class="favorite-card fade-in" id="card-food" style="animation-delay: 0.2s">
+                <div class="favorite-icon">🍕</div>
+                <h3 class="favorite-title">Comida Favorita</h3>
+                <p class="favorite-value">Strogonoff 🍛 e Parmegiana 🍽️</p>
+            </div>
+            <div class="favorite-card fade-in" id="card-sweet" style="animation-delay: 0.3s">
+                <div class="favorite-icon">🍫</div>
+                <h3 class="favorite-title">Doce Favorito</h3>
+                <p class="favorite-value">Todos os doces 🍰🍩🍪,<br>exceto chocolate amargo.</p>
+            </div>
+            <div class="favorite-card fade-in" id="card-music" style="animation-delay: 0.4s">
+                <div class="favorite-icon">🎵</div>
+                <h3 class="favorite-title">Música Favorita</h3>
+                <p class="favorite-value">"Can't Help Falling in Love" - Elvis Presley 🎶</p>
+            </div>
+            <div class="favorite-card fade-in" id="card-drink" style="animation-delay: 0.5s">
+                <div class="favorite-icon">☕</div>
+                <h3 class="favorite-title">Bebida Favorita</h3>
+                <p class="favorite-value">Coca-Cola Zero 🥤</p>
+            </div>
+            <div class="favorite-card fade-in" id="card-movie" style="animation-delay: 0.6s">
+                <div class="favorite-icon">🎬</div>
+                <h3 class="favorite-title">Filme Favorito</h3>
+                <p class="favorite-value">"Um Amor para Recordar" ❤️<br>e<br>"Diário de uma Paixão" 💕</p>
+            </div>
+            <div class="favorite-card fade-in" id="card-place" style="animation-delay: 0.7s">
+                <div class="favorite-icon">🌍</div>
+                <h3 class="favorite-title">Lugar Favorito</h3>
+                <p class="favorite-value">A casa dela 🏠❤️</p>
+            </div>
+            <div class="favorite-card fade-in" id="card-smile" style="animation-delay: 0.8s">
+                <div class="favorite-icon">💖</div>
+                <h3 class="favorite-title">Meu Sorriso</h3>
+                <p class="favorite-value">"Um sorriso que sempre tenta arrancar outro sorriso do seu rosto. ❤️"</p>
+            </div>
+            <div class="favorite-card fade-in" style="animation-delay: 0.9s">
+                <div class="favorite-icon">👀</div>
+                <h3 class="favorite-title">Meus Olhos</h3>
+                <p class="favorite-value">"Os olhos que sempre vão procurar você em qualquer lugar. ✨"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nova seção de Sonhos -->
+    <section class="dreams-section">
+        <h2 class="story-title fade-in">✨ NOSSOS SONHOS JUNTOS ✨</h2>
+        <p class="dreams-subtitle fade-in" style="animation-delay: 0.1s">"Alguns sonhos não nasceram apenas no meu coração, nasceram no nosso. ❤️"</p>
+        
+        <div class="dreams-grid">
+            <div class="dream-card fade-in" id="dream-pray" style="animation-delay: 0.2s">
+                <div class="dream-icon">🙏</div>
+                <h3 class="dream-title">Adorar a Deus Juntos</h3>
+                <p class="dream-desc">"Construir uma vida onde Deus seja sempre o centro de tudo que vivermos. ❤️"</p>
+                <div class="dream-progress-wrapper">
+                    <div class="dream-progress-info">
+                        <span class="dream-progress-text">"Em andamento... ❤️"</span>
+                        <span class="dream-progress-percent">95%</span>
+                    </div>
+                    <div class="dream-progress-track">
+                        <div class="dream-progress-fill" style="width: 95%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="dream-card fade-in" id="dream-marry" style="animation-delay: 0.3s">
+                <div class="dream-icon">💍</div>
+                <h3 class="dream-title">Casarmos</h3>
+                <p class="dream-desc">"Transformar nosso amor em uma aliança eterna diante de Deus e das pessoas que amamos. 💖"</p>
+                <div class="dream-progress-wrapper">
+                    <div class="dream-progress-info">
+                        <span class="dream-progress-text">"Carregando nosso futuro... 💍"</span>
+                        <span class="dream-progress-percent">80%</span>
+                    </div>
+                    <div class="dream-progress-track">
+                        <div class="dream-progress-fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="dream-card fade-in" id="dream-kids" style="animation-delay: 0.4s">
+                <div class="dream-icon">👶</div>
+                <h3 class="dream-title">Ter Filhos</h3>
+                <p class="dream-desc">"Ver um pedacinho de nós crescer, sorrir e encher nossa vida de amor. 👶❤️"</p>
+                <div class="dream-progress-wrapper">
+                    <div class="dream-progress-info">
+                        <span class="dream-progress-text">"Preparando os próximos capítulos... 👶"</span>
+                        <span class="dream-progress-percent">60%</span>
+                    </div>
+                    <div class="dream-progress-track">
+                        <div class="dream-progress-fill" style="width: 60%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="dream-card fade-in" id="dream-travel" style="animation-delay: 0.5s">
+                <div class="dream-icon">✈️</div>
+                <h3 class="dream-title">Viajar Juntos</h3>
+                <p class="dream-desc">"Colecionar lugares, momentos e lembranças inesquecíveis ao seu lado. 🌍💕"</p>
+                <div class="dream-progress-wrapper">
+                    <div class="dream-progress-info">
+                        <span class="dream-progress-text">"Destino sendo planejado... ✈️"</span>
+                        <span class="dream-progress-percent">70%</span>
+                    </div>
+                    <div class="dream-progress-track">
+                        <div class="dream-progress-fill" style="width: 70%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nova seção Final -->
+    <section class="finale-section">
+        <h2 class="story-title fade-in">✨ ANTES DE TERMINAR, PRECISO TE DIZER ISSO... ✨</h2>
+        
+        <div class="finale-box fade-in" style="animation-delay: 0.2s">
+            <p>Meu amor,</p>
+            
+            <p>Se você chegou até aqui, é porque conseguiu ver cada pedacinho do carinho que coloquei neste site para você.</p>
+            
+            <p>Talvez eu não seja perfeito, talvez eu nem sempre encontre as palavras certas, mas uma coisa eu tenho certeza: <strong class="finale-strong">você foi uma das melhores coisas que Deus colocou na minha vida.</strong></p>
+            
+            <p>Em cada sorriso seu eu encontro felicidade, em cada conversa eu encontro paz, e em cada momento ao seu lado eu encontro motivos para agradecer a Deus por ter permitido que nossos caminhos se cruzassem.</p>
+            
+            <p>Você é uma pessoa especial, não apenas pelo que faz por mim, mas pela <em class="finale-em">mulher incrível, carinhosa e cheia de fé que você é.</em></p>
+            
+            <p>Meu desejo é que Deus continue guiando nossos passos, fortalecendo nosso amor e nos permitindo viver todos aqueles sonhos que colocamos nesta página.</p>
+            
+            <p>Que possamos adorá-Lo juntos, crescer juntos, vencer juntos e construir uma história linda debaixo da Sua vontade.</p>
+            
+            <p class="finale-highlight">Obrigado por ser você.</p>
+            
+            <p class="finale-highlight">Obrigado por existir.</p>
+            
+            <p>E acima de tudo, obrigado por fazer meus dias mais felizes simplesmente por estar neles.</p>
+            
+            <p class="finale-signature">Eu te amo hoje, amanhã e em todos os dias que Deus permitir que eu esteja ao seu lado. ❤️</p>
+        </div>
+    </section>
+
+    <!-- Seção de Encerramento e Avaliação -->
+    <section class="ending-section">
+        <h2 class="story-title fade-in">❤️ FIMMM ❤️</h2>
+        <p class="dreams-subtitle fade-in" style="animation-delay: 0.1s">"Mas a nossa história está só começando... ❤️"</p>
+        
+        <div class="rating-container fade-in" style="animation-delay: 0.2s">
+            <h3 class="rating-title">⭐ O QUE VOCÊ ACHOU DO SITE? ⭐</h3>
+            <p class="rating-desc">"Depois de todo o trabalho que eu tive, seja boazinha na nota. 😜❤️"</p>
+            
+            <div class="rating-buttons">
+                <button class="rating-btn" data-value="0">0</button>
+                <button class="rating-btn" data-value="1">1</button>
+                <button class="rating-btn" data-value="2">2</button>
+                <button class="rating-btn" data-value="3">3</button>
+                <button class="rating-btn" data-value="4">4</button>
+                <button class="rating-btn" data-value="5">5</button>
+                <button class="rating-btn" data-value="6">6</button>
+                <button class="rating-btn" data-value="7">7</button>
+                <button class="rating-btn" data-value="8">8</button>
+                <button class="rating-btn" data-value="9">9</button>
+                <button class="rating-btn" data-value="10">10</button>
+            </div>
+            
+            <div id="rating-feedback" class="rating-feedback"></div>
+        </div>
+    </section>
+    <!-- Modal Qualidades -->
+    <div id="quality-modal" class="quality-modal">
+        <span class="quality-modal-nav prev-nav">&#10094;</span>
+        <div class="quality-modal-content">
+            <span class="quality-modal-close">&times;</span>
+            <div class="quality-modal-img-container">
+                <img id="quality-modal-img" src="" alt="Qualidade">
+            </div>
+            <div class="quality-modal-text-container">
+                <h3 id="quality-modal-title"></h3>
+                <p id="quality-modal-desc"></p>
+            </div>
+        </div>
+        <span class="quality-modal-nav next-nav">&#10095;</span>
+    </div>
+
+    <!-- Modal de Imagem Simples (Filhos) -->
+    <div id="image-modal" class="image-modal">
+        <span class="image-modal-close">&times;</span>
+        <div class="image-modal-content">
+            <img id="image-modal-img" src="" alt="Imagem ampliada">
+        </div>
+    </div>
+
+    <script src="site.js"></script>
+</body>
+</html>

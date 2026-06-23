@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uma surpresa para você ❤️</title>
+    <!-- Google Fonts for typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="hearts-container"></div>
+    
+    <div class="login-card">
+        <div id="login-form">
+            <h1>❤️ Uma surpresa feita especialmente para você ❤️</h1>
+            <p class="subtitle">Somente uma pessoa no mundo possui a chave para entrar ❤️</p>
+            
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Login" autocomplete="off">
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Senha">
+            </div>
+            
+            <button id="login-btn">Entrar ❤️</button>
+            
+            <div id="error-message"></div>
+        </div>
+
+        <div id="success-view" class="hidden">
+            <h2>✨ Acesso Permitido ✨</h2>
+            <p>Seja bem-vinda, meu amor! ❤️</p>
+            <div class="success-icon">❤️</div>
+            
+            <div class="gift-section">
+                <h3>🎁 Abra seu presente 🎁</h3>
+                <p class="gift-text">Preparei algo especial para você ❤️</p>
+                <button id="open-gift-btn" class="elegant-btn">✨ Abrir ✨</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
